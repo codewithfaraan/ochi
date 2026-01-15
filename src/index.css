@@ -1,0 +1,13 @@
+@import "tailwindcss";
+@font-face {
+    font-family: fonta ;
+    src: url(./Fonts/NeueMontreal-Regular.woff);
+}
+@font-face {
+    font-family: fontb;
+    src: url(./Fonts/FoundersGrotesk-Semibold.woff);
+}
+@font-face {
+    font-family: fontc;
+    src: url(./Fonts/FoundersGrotesk-Semibold.woff2);
+}
