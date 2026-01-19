@@ -11,3 +11,6 @@
     font-family: fontc;
     src: url(./Fonts/FoundersGrotesk-Semibold.woff2);
 }
+body{
+    overflow-x: hidden;
+}
